@@ -1,3 +1,7 @@
+//Guardian de inclusion multiple
+#ifndef VEHICULO_H
+#define VEHICULO_H
+
 #include<iostream>
 using namespace std;
 
@@ -32,3 +36,4 @@ class Vehiculo{
             return color;
         }
 };
+#endif
