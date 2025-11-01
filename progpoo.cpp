@@ -1,13 +1,22 @@
 //
 #include <iostream>
-#include "ClaseDerivada.h"
+#include "Planta.h"
+#include "AnimalCarnivoro.h"
+#include "AnimalHerbivoro.h"
 using namespace std;
 
 int main(int argc,char** argv){
-    ClaseDerivada* ob1 = new ClaseDerivada(5,10,15);
+    Planta* planta1 = new Planta();
 
-    cout<<"El valor de x es: "<<ob1->getX()<<endl;
-     
-    delete ob1;
+    planta1->alimentarse();
+
+    AnimalCarnivoro* animal1 = new AnimalCarnivoro();
+
+    animal1->alimentarse();
+
+    AnimalHerbivoro* animal2 = new AnimalHerbivoro();
+
+    animal2->alimentarse();
+
     return 0;
 }
