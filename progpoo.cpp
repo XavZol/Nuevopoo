@@ -1,22 +1,22 @@
-//
+// Poliformismo en C++
 #include <iostream>
-#include "Planta.h"
-#include "AnimalCarnivoro.h"
-#include "AnimalHerbivoro.h"
+#include "Poligono.h"
+#include "Triangulos.h"
+#include "Rectangulo.h"
 using namespace std;
 
-int main(int argc,char** argv){
-    Planta* planta1 = new Planta();
+int main(int argc, char **argv)
+{
+    Poligono *poligonos[2];
 
-    planta1->alimentarse();
+    poligono[0] = new Rectangulo(7, 4);   // Las clases derivadas se metan dentro de su clase base
+    poligono[1] = new Triangulo(3, 4, 4); // Los diferentes objetos pueden comportarse de difereente manera con el mismo metodo o mensaje
 
-    AnimalCarnivoro* animal1 = new AnimalCarnivoro();
-
-    animal1->alimentarse();
-
-    AnimalHerbivoro* animal2 = new AnimalHerbivoro();
-
-    animal2->alimentarse();
+    for (int i = 0; i < 2; i++)
+    {
+        cout << "Area: " << poligonos[i]->area() << endl;
+        cout << "Perimetro: " << poligonos[i]->perimetro() << endl;
+    }
 
     return 0;
 }
